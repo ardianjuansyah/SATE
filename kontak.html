@@ -1,0 +1,329 @@
+<!-- =========================
+FILE: kontak.html
+========================= -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Kontak - Sate Malibu</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link rel="preconnect"
+  href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+  href="https://fonts.gstatic.com"
+  crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+  rel="stylesheet">
+
+  <!-- ICON -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+
+  <a href="index.html" class="logo">
+    <img src="https://www.satemalibu.com/img/logo.png">
+  </a>
+
+  <nav class="navbar">
+
+    <a href="index.html">BERANDA</a>
+
+    <a href="tentang.html">TENTANG</a>
+
+    <!-- DROPDOWN -->
+    <div class="dropdown">
+
+      <button
+      class="dropdown-btn"
+      onclick="toggleDropdown(event)">
+
+        MENU
+        <i class="fa-solid fa-caret-down"></i>
+
+      </button>
+
+      <div class="dropdown-content">
+
+        <a href="menu.html">MAKANAN</a>
+
+        <a href="minuman.html">MINUMAN</a>
+
+      </div>
+
+    </div>
+
+    <a href="kontak.html" class="active">
+      KONTAK
+    </a>
+
+  </nav>
+
+  <div class="social">
+
+    <i class="fab fa-facebook-f"></i>
+
+    <i class="fab fa-instagram"></i>
+
+  </div>
+
+  <div class="menu-toggle"
+  onclick="toggleMenu()">
+
+    ☰
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+<section class="about-hero">
+
+  <div class="hero-text">
+
+    <h1>Kontak Kami</h1>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section">
+
+  <div class="contact-container">
+
+    <!-- FORM -->
+    <div class="contact-form">
+
+      <h2>Hubungi Kami</h2>
+
+      <form>
+
+        <textarea
+        placeholder="Pesan anda"></textarea>
+
+        <div class="input-group">
+
+          <input
+          type="text"
+          placeholder="Nama anda">
+
+          <input
+          type="email"
+          placeholder="Email anda">
+
+        </div>
+
+        <input
+        type="text"
+        placeholder="Perihal">
+
+        <button type="submit">
+          KIRIM
+        </button>
+
+      </form>
+
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-info">
+
+      <div class="info-box">
+
+        <i class="fa-regular fa-building"></i>
+
+        <div>
+
+          <h4>Outlet Kami</h4>
+
+          <p>
+            Jl. Taman Galaxy Raya Blok A2H
+            RT.003/RW.014, Jaka Setia
+            Bekasi Selatan Jawa Barat 17147
+          </p>
+
+          <br>
+
+          <p>
+            EATS & CO, Grand Metropolitan Mall
+            lantai 3E, Bekasi
+          </p>
+
+          <br>
+
+          <p>
+            Warung Tenda Fresh Market
+            blok TRC 10 Kota Wisata
+          </p>
+
+          <br>
+
+          <p>
+            JTOWN, Jl. Jatinegara Timur No.60,
+            Bali Mester, Kecamatan Jatinegara,
+            Jakarta
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="info-box">
+
+        <i class="fa-solid fa-mobile-screen"></i>
+
+        <div>
+
+          <h4>HP/WA</h4>
+
+          <p>081281750096</p>
+
+        </div>
+
+      </div>
+
+      <div class="info-box">
+
+        <i class="fa-regular fa-envelope"></i>
+
+        <div>
+
+          <h4>Email Kami</h4>
+
+          <p>satemalibu@gmail.com</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+TAMBAHKAN PALING BAWAH
+SEBELUM </body> di index.html
+========================= -->
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- KOLOM 1 -->
+    <div class="footer-box">
+
+      <img
+      src="https://www.satemalibu.com/img/logo.png"
+      class="footer-logo">
+
+      <p>
+        Jl. Taman Galaxy Raya Blok A2H,
+        RT.003/RW.014, Jaka Setia,
+        Bekasi Selatan Jawa Barat 17147
+      </p>
+
+      <p>Telp: 081281750096</p>
+
+      <p>Email: satemalibu@gmail.com</p>
+
+      <a href="index.html" class="outlet-link">
+        Outlet lainnya >>
+      </a>
+
+      <div class="footer-social">
+
+        <i class="fab fa-facebook-square"></i>
+
+        <i class="fab fa-instagram"></i>
+
+      </div>
+
+    </div>
+
+    <!-- KOLOM 2 -->
+    <div class="footer-box">
+
+      <h3>Links</h3>
+
+      <div class="footer-links">
+
+        <div class="link-column">
+          <a href="index.html">Home</a>
+          <a href="tentang.html">Tentang</a>
+          <a href="menu.html">Menu Makanan</a>
+        </div>
+
+        <div class="link-column">
+          <a href="minuman.html">Menu Minuman</a>
+          <a href="#">Lokasi</a>
+          <a href="kontak.html">Kontak</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- KOLOM 3 -->
+    <div class="footer-box">
+
+      <h3>Tentang Kami</h3>
+
+      <p>
+        Tegal terkenal dengan kuliner sate kambing muda.
+        Sate kambing muda dari Tegal terkenal dengan dagingnya
+        yang empuk dan juicy, tidak prengus dan benar-benar lezat.
+      </p>
+
+      <p>
+        Digemari bukan hanya oleh orang dewasa,
+        anak-anakpun pasti suka.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="copyright">
+
+    Copyright ©2026.
+    <span>Sate Malibu.</span>
+    All rights reserved.
+
+  </div>
+
+</footer>
+
+<!-- TAMBAHKAN SEBELUM </body> DI SEMUA HALAMAN -->
+
+<a
+href="https://wa.me/6281281750096"
+class="wa-float"
+target="_blank">
+
+  <i class="fab fa-whatsapp"></i>
+
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

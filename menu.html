@@ -1,0 +1,559 @@
+<!-- =========================
+FILE: menu.html
+========================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Menu - Sate Malibu</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- ICON -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+
+  <a href="index.html" class="logo">
+    <img src="https://www.satemalibu.com/img/logo.png">
+  </a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+
+    <a href="index.html">BERANDA</a>
+
+    <a href="tentang.html">TENTANG</a>
+
+    <!-- DROPDOWN -->
+    <!-- =========================
+GANTI BAGIAN DROPDOWN DI menu.html
+========================= -->
+
+<div class="dropdown">
+
+  <button class="dropdown-btn active">
+    MENU
+    <i class="fa-solid fa-caret-down"></i>
+  </button>
+
+  <div class="dropdown-content">
+
+    <a href="menu.html">MAKANAN</a>
+
+    <a href="minuman.html">MINUMAN</a>
+
+  </div>
+
+</div>
+
+    <a href="kontak.html">KONTAK</a>
+
+  </nav>
+
+  <!-- SOCIAL -->
+  <div class="social">
+
+    <i class="fab fa-facebook-f"></i>
+
+    <i class="fab fa-instagram"></i>
+
+  </div>
+
+  <!-- HAMBURGER -->
+  <div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+  </div>
+
+</header>
+
+<!-- HERO -->
+<section class="about-hero">
+
+  <div class="hero-text">
+    <h1>Menu Kami</h1>
+  </div>
+
+</section>
+
+<!-- MAKANAN -->
+<section class="favorite-menu" id="makanan">
+
+  <div class="menu-title">
+
+    <span>Menu Favorit</span>
+
+    <h2>Menu Spesialis Malibu</h2>
+
+    <p>
+      (Melayani pemesanan atau bakar di tempat untuk semua acara)
+    </p>
+
+  </div>
+
+  <div class="favorite-grid">
+
+    <!-- ITEM -->
+    <div class="favorite-card">
+
+      <img src="https://www.satemalibu.com/img/food_menu/batibulcampur.png">
+
+      <div class="favorite-content">
+
+        <h3>SATE BATIBUL CAMPUR</h3>
+
+        <p>Sate Kambing Batibul Campur (10 Tusuk)</p>
+
+        <h4>Harga Rp. 80.000,-</h4>
+
+        <button onclick="orderWA('Sate Batibul Campur')">
+          Order Sekarang
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- ITEM -->
+    <div class="favorite-card">
+
+      <img src="https://www.satemalibu.com/img/food_menu/sotokambing.png">
+
+      <div class="favorite-content">
+
+        <h3>SOTO KAMBING</h3>
+
+        <p>Soto Kambing Batibul</p>
+
+        <h4>Harga Rp. 50.000,-</h4>
+
+        <button onclick="orderWA('Soto Kambing')">
+          Order Sekarang
+        </button>
+
+      </div>
+
+    </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/batibulldaging.png">
+
+    <div class="favorite-content">
+
+      <h3>SATE BATIBUL DAGING</h3>
+
+      <p>Sate Kambing Batibul Daging (8 Tusuk)</p>
+
+      <h4>Harga Rp. 90.000,-</h4>
+
+      <button onclick="orderWA('Sate Batibul Daging')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/sotoayamnasi.png">
+
+    <div class="favorite-content">
+
+      <h3>SOTO BETAWI</h3>
+
+      <p>Soto Betawi Legend + Nasi</p>
+
+      <h4>Harga Rp. 55.000,-</h4>
+
+      <button onclick="orderWA('Soto Betawi')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/ayam.png">
+
+    <div class="favorite-content">
+
+      <h3>SATE AYAM MALIBU DAGING</h3>
+
+      <p>Sate Ayam Malibu Daging (10 Tusuk)</p>
+
+      <h4>Harga Rp. 45.000,-</h4>
+
+      <button onclick="orderWA('Sate Ayam Malibu Daging')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/sotoayam.png">
+
+    <div class="favorite-content">
+
+      <h3>SOTO AYAM</h3>
+
+      <p>Soto Ayam Malibu + Nasi</p>
+
+      <h4>Harga Rp. 35.000,-</h4>
+
+      <button onclick="orderWA('Soto Ayam')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/ayam.png">
+
+    <div class="favorite-content">
+
+      <h3>SATE AYAM MALIBU CAMPUR</h3>
+
+      <p>Sate Ayam Malibu Campur Lemak (10 Tusuk)</p>
+
+      <h4>Harga Rp. 40.000,-</h4>
+
+      <button onclick="orderWA('Sate Ayam Malibu Campur')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/nasigoreng.png">
+
+    <div class="favorite-content">
+
+      <h3>NASI GORENG KAMBING</h3>
+
+      <p>Nasi Goreng Kambing Batibul</p>
+
+      <h4>Harga Rp. 45.000,-</h4>
+
+      <button onclick="orderWA('Nasi Goreng Kambing')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/taichan.png">
+
+    <div class="favorite-content">
+
+      <h3>SATE TAICHAN MALIBU</h3>
+
+      <p>Sate Ayam Taichan Malibu (10 Tusuk)</p>
+
+      <h4>Harga Rp. 40.000,-</h4>
+
+      <button onclick="orderWA('Sate Taichan Malibu')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/nasigorengayam.png">
+
+    <div class="favorite-content">
+
+      <h3>NASI GORENG AYAM</h3>
+
+      <p>Nasi Goreng Ayam Malibu</p>
+
+      <h4>Harga Rp. 35.000,-</h4>
+
+      <button onclick="orderWA('Nasi Goreng Ayam')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/sotokambing.png">
+
+    <div class="favorite-content">
+
+      <h3>SOTO KAMBING</h3>
+
+      <p>Soto Kambing Batibul</p>
+
+      <h4>Harga Rp. 50.000,-</h4>
+
+      <button onclick="orderWA('Soto Kambing')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/nasigorengmalibu.png">
+
+    <div class="favorite-content">
+
+      <h3>NASI GORENG KAMPOENG</h3>
+
+      <p>Nasi Goreng Kampoeng Malibu</p>
+
+      <h4>Harga Rp. 25.000,-</h4>
+
+      <button onclick="orderWA('Nasi Goreng Kampoeng')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/gulaikambing.png">
+
+    <div class="favorite-content">
+
+      <h3>GULAI KAMBING</h3>
+
+      <p>Gulai Kambing Batibul</p>
+
+      <h4>Harga Rp. 50.000,-</h4>
+
+      <button onclick="orderWA('Gulai Kambing')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/migoreng.png">
+
+    <div class="favorite-content">
+
+      <h3>MIE GORENG</h3>
+
+      <p>Mie Goreng Jawa Tradisional</p>
+
+      <h4>Harga Rp. 25.000,-</h4>
+
+      <button onclick="orderWA('Mie Goreng')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/tongsengkambing.png">
+
+    <div class="favorite-content">
+
+      <h3>TONGSENG KAMBING</h3>
+
+      <p>Tongseng Kambing Batibul</p>
+
+      <h4>Harga Rp. 55.000,-</h4>
+
+      <button onclick="orderWA('Tongseng Kambing')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- item -->
+  <div class="favorite-card">
+
+    <img src="https://www.satemalibu.com/img/food_menu/migoreng.png">
+
+    <div class="favorite-content">
+
+      <h3>MIE GORENG KAMBING</h3>
+
+      <p>Mie Goreng Kambing Batibul</p>
+
+      <h4>Harga Rp. 35.000,-</h4>
+
+      <button onclick="orderWA('Mie Goreng Kambing')">
+        Order Sekarang
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+TAMBAHKAN PALING BAWAH
+SEBELUM </body> di index.html
+========================= -->
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- KOLOM 1 -->
+    <div class="footer-box">
+
+      <img
+      src="https://www.satemalibu.com/img/logo.png"
+      class="footer-logo">
+
+      <p>
+        Jl. Taman Galaxy Raya Blok A2H,
+        RT.003/RW.014, Jaka Setia,
+        Bekasi Selatan Jawa Barat 17147
+      </p>
+
+      <p>Telp: 081281750096</p>
+
+      <p>Email: satemalibu@gmail.com</p>
+
+      <a href="index.html" class="outlet-link">
+        Outlet lainnya >>
+      </a>
+
+      <div class="footer-social">
+
+        <i class="fab fa-facebook-square"></i>
+
+        <i class="fab fa-instagram"></i>
+
+      </div>
+
+    </div>
+
+    <!-- KOLOM 2 -->
+    <div class="footer-box">
+
+      <h3>Links</h3>
+
+      <div class="footer-links">
+
+        <div class="link-column">
+          <a href="index.html">Home</a>
+          <a href="tentang.html">Tentang</a>
+          <a href="menu.html">Menu Makanan</a>
+        </div>
+
+        <div class="link-column">
+          <a href="minuman.html">Menu Minuman</a>
+          <a href="#">Lokasi</a>
+          <a href="kontak.html">Kontak</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- KOLOM 3 -->
+    <div class="footer-box">
+
+      <h3>Tentang Kami</h3>
+
+      <p>
+        Tegal terkenal dengan kuliner sate kambing muda.
+        Sate kambing muda dari Tegal terkenal dengan dagingnya
+        yang empuk dan juicy, tidak prengus dan benar-benar lezat.
+      </p>
+
+      <p>
+        Digemari bukan hanya oleh orang dewasa,
+        anak-anakpun pasti suka.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="copyright">
+
+    Copyright ©2026.
+    <span>Sate Malibu.</span>
+    All rights reserved.
+
+  </div>
+
+</footer>
+
+<!-- TAMBAHKAN SEBELUM </body> DI SEMUA HALAMAN -->
+
+<a
+href="https://wa.me/6281281750096"
+class="wa-float"
+target="_blank">
+
+  <i class="fab fa-whatsapp"></i>
+
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
